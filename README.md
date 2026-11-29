@@ -29,6 +29,7 @@
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/nikhilprti2008/leetcode-solutions/tree/main/Solutions/0225-implement-stack-using-queues) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/nikhilprti2008/leetcode-solutions/tree/main/Solutions/1047-remove-all-adjacent-duplicates-in-string) |
+| [0144-binary-tree-preorder-traversal](https://github.com/nikhilprti2008/leetcode-solutions/tree/main/Solutions/0144-binary-tree-preorder-traversal) |
 
 ## Design
 |  |
@@ -67,6 +68,7 @@
 | [0110-balanced-binary-tree](https://github.com/nikhilprti2008/leetcode-solutions/tree/main/Solutions/0110-balanced-binary-tree) |
 | [0226-invert-binary-tree](https://github.com/nikhilprti2008/leetcode-solutions/tree/main/Solutions/0226-invert-binary-tree) |
 | [0101-symmetric-tree](https://github.com/nikhilprti2008/leetcode-solutions/tree/main/Solutions/0101-symmetric-tree) |
+| [0144-binary-tree-preorder-traversal](https://github.com/nikhilprti2008/leetcode-solutions/tree/main/Solutions/0144-binary-tree-preorder-traversal) |
 
 ## Depth-First Search
 |  |
@@ -74,6 +76,7 @@
 | [0110-balanced-binary-tree](https://github.com/nikhilprti2008/leetcode-solutions/tree/main/Solutions/0110-balanced-binary-tree) |
 | [0226-invert-binary-tree](https://github.com/nikhilprti2008/leetcode-solutions/tree/main/Solutions/0226-invert-binary-tree) |
 | [0101-symmetric-tree](https://github.com/nikhilprti2008/leetcode-solutions/tree/main/Solutions/0101-symmetric-tree) |
+| [0144-binary-tree-preorder-traversal](https://github.com/nikhilprti2008/leetcode-solutions/tree/main/Solutions/0144-binary-tree-preorder-traversal) |
 
 ## Binary Tree
 |  |
@@ -81,6 +84,7 @@
 | [0110-balanced-binary-tree](https://github.com/nikhilprti2008/leetcode-solutions/tree/main/Solutions/0110-balanced-binary-tree) |
 | [0226-invert-binary-tree](https://github.com/nikhilprti2008/leetcode-solutions/tree/main/Solutions/0226-invert-binary-tree) |
 | [0101-symmetric-tree](https://github.com/nikhilprti2008/leetcode-solutions/tree/main/Solutions/0101-symmetric-tree) |
+| [0144-binary-tree-preorder-traversal](https://github.com/nikhilprti2008/leetcode-solutions/tree/main/Solutions/0144-binary-tree-preorder-traversal) |
 
 ## Breadth-First Search
 |  |
