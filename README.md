@@ -94,4 +94,14 @@
 | [0226-invert-binary-tree](https://github.com/nikhilprti2008/leetcode-solutions/tree/main/Solutions/0226-invert-binary-tree) |
 | [0101-symmetric-tree](https://github.com/nikhilprti2008/leetcode-solutions/tree/main/Solutions/0101-symmetric-tree) |
 | [0102-binary-tree-level-order-traversal](https://github.com/nikhilprti2008/leetcode-solutions/tree/main/Solutions/0102-binary-tree-level-order-traversal) |
+
+## Linked List
+|  |
+| ------- |
+| [0203-remove-linked-list-elements](https://github.com/nikhilprti2008/leetcode-solutions/tree/main/Solutions/0203-remove-linked-list-elements) |
+
+## Recursion
+|  |
+| ------- |
+| [0203-remove-linked-list-elements](https://github.com/nikhilprti2008/leetcode-solutions/tree/main/Solutions/0203-remove-linked-list-elements) |
 <!---LeetCode Topics End-->
