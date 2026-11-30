@@ -13,6 +13,7 @@
 | ------- |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/nikhilprti2008/leetcode-solutions/tree/main/Solutions/1423-maximum-points-you-can-obtain-from-cards) |
 | [0054-spiral-matrix](https://github.com/nikhilprti2008/leetcode-solutions/tree/main/Solutions/0054-spiral-matrix) |
+| [0118-pascals-triangle](https://github.com/nikhilprti2008/leetcode-solutions/tree/main/Solutions/0118-pascals-triangle) |
 
 ## Sliding Window
 |  |
@@ -104,4 +105,9 @@
 |  |
 | ------- |
 | [0203-remove-linked-list-elements](https://github.com/nikhilprti2008/leetcode-solutions/tree/main/Solutions/0203-remove-linked-list-elements) |
+
+## Dynamic Programming
+|  |
+| ------- |
+| [0118-pascals-triangle](https://github.com/nikhilprti2008/leetcode-solutions/tree/main/Solutions/0118-pascals-triangle) |
 <!---LeetCode Topics End-->
