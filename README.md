@@ -14,6 +14,7 @@
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/nikhilprti2008/leetcode-solutions/tree/main/Solutions/1423-maximum-points-you-can-obtain-from-cards) |
 | [0054-spiral-matrix](https://github.com/nikhilprti2008/leetcode-solutions/tree/main/Solutions/0054-spiral-matrix) |
 | [0118-pascals-triangle](https://github.com/nikhilprti2008/leetcode-solutions/tree/main/Solutions/0118-pascals-triangle) |
+| [0682-baseball-game](https://github.com/nikhilprti2008/leetcode-solutions/tree/main/Solutions/0682-baseball-game) |
 
 ## Sliding Window
 |  |
@@ -31,6 +32,7 @@
 | [0225-implement-stack-using-queues](https://github.com/nikhilprti2008/leetcode-solutions/tree/main/Solutions/0225-implement-stack-using-queues) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/nikhilprti2008/leetcode-solutions/tree/main/Solutions/1047-remove-all-adjacent-duplicates-in-string) |
 | [0144-binary-tree-preorder-traversal](https://github.com/nikhilprti2008/leetcode-solutions/tree/main/Solutions/0144-binary-tree-preorder-traversal) |
+| [0682-baseball-game](https://github.com/nikhilprti2008/leetcode-solutions/tree/main/Solutions/0682-baseball-game) |
 
 ## Design
 |  |
@@ -63,6 +65,7 @@
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/nikhilprti2008/leetcode-solutions/tree/main/Solutions/0054-spiral-matrix) |
+| [0682-baseball-game](https://github.com/nikhilprti2008/leetcode-solutions/tree/main/Solutions/0682-baseball-game) |
 
 ## Tree
 |  |
