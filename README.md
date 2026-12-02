@@ -107,11 +107,13 @@
 | ------- |
 | [0203-remove-linked-list-elements](https://github.com/nikhilprti2008/leetcode-solutions/tree/main/Solutions/0203-remove-linked-list-elements) |
 | [0160-intersection-of-two-linked-lists](https://github.com/nikhilprti2008/leetcode-solutions/tree/main/Solutions/0160-intersection-of-two-linked-lists) |
+| [0021-merge-two-sorted-lists](https://github.com/nikhilprti2008/leetcode-solutions/tree/main/Solutions/0021-merge-two-sorted-lists) |
 
 ## Recursion
 |  |
 | ------- |
 | [0203-remove-linked-list-elements](https://github.com/nikhilprti2008/leetcode-solutions/tree/main/Solutions/0203-remove-linked-list-elements) |
+| [0021-merge-two-sorted-lists](https://github.com/nikhilprti2008/leetcode-solutions/tree/main/Solutions/0021-merge-two-sorted-lists) |
 
 ## Dynamic Programming
 |  |
