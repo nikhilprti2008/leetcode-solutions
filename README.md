@@ -57,6 +57,7 @@
 | ------- |
 | [1768-merge-strings-alternately](https://github.com/nikhilprti2008/leetcode-solutions/tree/main/Solutions/1768-merge-strings-alternately) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/nikhilprti2008/leetcode-solutions/tree/main/Solutions/1047-remove-all-adjacent-duplicates-in-string) |
+| [0058-length-of-last-word](https://github.com/nikhilprti2008/leetcode-solutions/tree/main/Solutions/0058-length-of-last-word) |
 
 ## Matrix
 |  |
