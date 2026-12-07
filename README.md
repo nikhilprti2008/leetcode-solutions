@@ -125,4 +125,9 @@
 |  |
 | ------- |
 | [0160-intersection-of-two-linked-lists](https://github.com/nikhilprti2008/leetcode-solutions/tree/main/Solutions/0160-intersection-of-two-linked-lists) |
+
+## Uncategorized
+|  |
+| ------- |
+| [4134-k-step-array-simulation](https://github.com/nikhilprti2008/leetcode-solutions/tree/main/Solutions/4134-k-step-array-simulation) |
 <!---LeetCode Topics End-->
