@@ -131,4 +131,5 @@
 | ------- |
 | [4134-k-step-array-simulation](https://github.com/nikhilprti2008/leetcode-solutions/tree/main/Solutions/4134-k-step-array-simulation) |
 | [4125-find-the-mirror-exception](https://github.com/nikhilprti2008/leetcode-solutions/tree/main/Solutions/4125-find-the-mirror-exception) |
+| [4078-three-fibonacci-sum](https://github.com/nikhilprti2008/leetcode-solutions/tree/main/Solutions/4078-three-fibonacci-sum) |
 <!---LeetCode Topics End-->
