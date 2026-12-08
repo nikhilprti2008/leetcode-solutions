@@ -15,6 +15,7 @@
 | [0054-spiral-matrix](https://github.com/nikhilprti2008/leetcode-solutions/tree/main/Solutions/0054-spiral-matrix) |
 | [0118-pascals-triangle](https://github.com/nikhilprti2008/leetcode-solutions/tree/main/Solutions/0118-pascals-triangle) |
 | [0682-baseball-game](https://github.com/nikhilprti2008/leetcode-solutions/tree/main/Solutions/0682-baseball-game) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/nikhilprti2008/leetcode-solutions/tree/main/Solutions/0167-two-sum-ii-input-array-is-sorted) |
 
 ## Sliding Window
 |  |
@@ -51,6 +52,7 @@
 | ------- |
 | [1768-merge-strings-alternately](https://github.com/nikhilprti2008/leetcode-solutions/tree/main/Solutions/1768-merge-strings-alternately) |
 | [0160-intersection-of-two-linked-lists](https://github.com/nikhilprti2008/leetcode-solutions/tree/main/Solutions/0160-intersection-of-two-linked-lists) |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/nikhilprti2008/leetcode-solutions/tree/main/Solutions/0167-two-sum-ii-input-array-is-sorted) |
 
 ## String
 |  |
@@ -132,4 +134,9 @@
 | [4134-k-step-array-simulation](https://github.com/nikhilprti2008/leetcode-solutions/tree/main/Solutions/4134-k-step-array-simulation) |
 | [4125-find-the-mirror-exception](https://github.com/nikhilprti2008/leetcode-solutions/tree/main/Solutions/4125-find-the-mirror-exception) |
 | [4078-three-fibonacci-sum](https://github.com/nikhilprti2008/leetcode-solutions/tree/main/Solutions/4078-three-fibonacci-sum) |
+
+## Binary Search
+|  |
+| ------- |
+| [0167-two-sum-ii-input-array-is-sorted](https://github.com/nikhilprti2008/leetcode-solutions/tree/main/Solutions/0167-two-sum-ii-input-array-is-sorted) |
 <!---LeetCode Topics End-->
