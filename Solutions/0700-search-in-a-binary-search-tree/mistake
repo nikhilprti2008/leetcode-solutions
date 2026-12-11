@@ -1,0 +1,60 @@
+# LeetCode 700 – Search in a Binary Search Tree (Mistakes)
+
+### 1. Wrong Direction in BST
+- If `root->val < val` → Go RIGHT.
+- If `root->val > val` → Go LEFT.
+- If `root->val == val` → Return root.
+
+**Remember:** Greater value = RIGHT, Smaller value = LEFT.
+
+### 2. Missing Return in Recursion
+
+Incorrect:
+```cpp
+searchBST(root->right, val);
+```
+
+Correct:
+```cpp
+return searchBST(root->right, val);
+```
+
+**Reason:** We must return the result of the recursive function to the previous call.
+
+### 3. Confusion Between Print and Return
+- `print()` displays the tree.
+- `return root` returns the address/reference of the matching node.
+- LeetCode 700 requires returning the subtree's root, not printing it.
+
+### 4. Correct Code
+
+```cpp
+TreeNode* searchBST(TreeNode* root, int val) {
+
+    if(root == NULL) return NULL;
+
+    if(root->val == val) {
+        return root;
+    }
+
+    if(root->val < val) {
+        return searchBST(root->right, val);
+    }
+
+    return searchBST(root->left, val);
+}
+```
+
+### 5. Complexity
+- Time Complexity: O(h)
+- Space Complexity: O(h) due to recursion stack.
+- h = Height of the BST.
+
+### Golden Rule
+BST Searching = Compare → Choose Direction → Recursive Call → Return Result.
+
+### My Mistakes Checklist
+1. Confused LEFT and RIGHT direction.
+2. Forgot return in recursive calls.
+3. Confused printing a subtree with returning its root.
+4. Need to compare target with the current node carefully.
