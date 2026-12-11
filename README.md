@@ -85,6 +85,7 @@
 | [0102-binary-tree-level-order-traversal](https://github.com/nikhilprti2008/leetcode-solutions/tree/main/Solutions/0102-binary-tree-level-order-traversal) |
 | [0094-binary-tree-inorder-traversal](https://github.com/nikhilprti2008/leetcode-solutions/tree/main/Solutions/0094-binary-tree-inorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/nikhilprti2008/leetcode-solutions/tree/main/Solutions/0145-binary-tree-postorder-traversal) |
+| [0700-search-in-a-binary-search-tree](https://github.com/nikhilprti2008/leetcode-solutions/tree/main/Solutions/0700-search-in-a-binary-search-tree) |
 
 ## Depth-First Search
 |  |
@@ -106,6 +107,7 @@
 | [0102-binary-tree-level-order-traversal](https://github.com/nikhilprti2008/leetcode-solutions/tree/main/Solutions/0102-binary-tree-level-order-traversal) |
 | [0094-binary-tree-inorder-traversal](https://github.com/nikhilprti2008/leetcode-solutions/tree/main/Solutions/0094-binary-tree-inorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/nikhilprti2008/leetcode-solutions/tree/main/Solutions/0145-binary-tree-postorder-traversal) |
+| [0700-search-in-a-binary-search-tree](https://github.com/nikhilprti2008/leetcode-solutions/tree/main/Solutions/0700-search-in-a-binary-search-tree) |
 
 ## Breadth-First Search
 |  |
@@ -149,4 +151,9 @@
 |  |
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/nikhilprti2008/leetcode-solutions/tree/main/Solutions/0167-two-sum-ii-input-array-is-sorted) |
+
+## Binary Search Tree
+|  |
+| ------- |
+| [0700-search-in-a-binary-search-tree](https://github.com/nikhilprti2008/leetcode-solutions/tree/main/Solutions/0700-search-in-a-binary-search-tree) |
 <!---LeetCode Topics End-->
