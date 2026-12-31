@@ -58,6 +58,7 @@
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/nikhilprti2008/leetcode-solutions/tree/main/Solutions/0167-two-sum-ii-input-array-is-sorted) |
 | [0876-middle-of-the-linked-list](https://github.com/nikhilprti2008/leetcode-solutions/tree/main/Solutions/0876-middle-of-the-linked-list) |
 | [0011-container-with-most-water](https://github.com/nikhilprti2008/leetcode-solutions/tree/main/Solutions/0011-container-with-most-water) |
+| [0019-remove-nth-node-from-end-of-list](https://github.com/nikhilprti2008/leetcode-solutions/tree/main/Solutions/0019-remove-nth-node-from-end-of-list) |
 
 ## String
 |  |
@@ -125,6 +126,7 @@
 | [0160-intersection-of-two-linked-lists](https://github.com/nikhilprti2008/leetcode-solutions/tree/main/Solutions/0160-intersection-of-two-linked-lists) |
 | [0021-merge-two-sorted-lists](https://github.com/nikhilprti2008/leetcode-solutions/tree/main/Solutions/0021-merge-two-sorted-lists) |
 | [0876-middle-of-the-linked-list](https://github.com/nikhilprti2008/leetcode-solutions/tree/main/Solutions/0876-middle-of-the-linked-list) |
+| [0019-remove-nth-node-from-end-of-list](https://github.com/nikhilprti2008/leetcode-solutions/tree/main/Solutions/0019-remove-nth-node-from-end-of-list) |
 
 ## Recursion
 |  |
