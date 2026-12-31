@@ -16,6 +16,7 @@
 | [0118-pascals-triangle](https://github.com/nikhilprti2008/leetcode-solutions/tree/main/Solutions/0118-pascals-triangle) |
 | [0682-baseball-game](https://github.com/nikhilprti2008/leetcode-solutions/tree/main/Solutions/0682-baseball-game) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/nikhilprti2008/leetcode-solutions/tree/main/Solutions/0167-two-sum-ii-input-array-is-sorted) |
+| [0011-container-with-most-water](https://github.com/nikhilprti2008/leetcode-solutions/tree/main/Solutions/0011-container-with-most-water) |
 
 ## Sliding Window
 |  |
@@ -56,6 +57,7 @@
 | [0160-intersection-of-two-linked-lists](https://github.com/nikhilprti2008/leetcode-solutions/tree/main/Solutions/0160-intersection-of-two-linked-lists) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/nikhilprti2008/leetcode-solutions/tree/main/Solutions/0167-two-sum-ii-input-array-is-sorted) |
 | [0876-middle-of-the-linked-list](https://github.com/nikhilprti2008/leetcode-solutions/tree/main/Solutions/0876-middle-of-the-linked-list) |
+| [0011-container-with-most-water](https://github.com/nikhilprti2008/leetcode-solutions/tree/main/Solutions/0011-container-with-most-water) |
 
 ## String
 |  |
@@ -156,4 +158,9 @@
 |  |
 | ------- |
 | [0700-search-in-a-binary-search-tree](https://github.com/nikhilprti2008/leetcode-solutions/tree/main/Solutions/0700-search-in-a-binary-search-tree) |
+
+## Greedy
+|  |
+| ------- |
+| [0011-container-with-most-water](https://github.com/nikhilprti2008/leetcode-solutions/tree/main/Solutions/0011-container-with-most-water) |
 <!---LeetCode Topics End-->
