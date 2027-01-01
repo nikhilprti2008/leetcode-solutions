@@ -127,6 +127,7 @@
 | [0021-merge-two-sorted-lists](https://github.com/nikhilprti2008/leetcode-solutions/tree/main/Solutions/0021-merge-two-sorted-lists) |
 | [0876-middle-of-the-linked-list](https://github.com/nikhilprti2008/leetcode-solutions/tree/main/Solutions/0876-middle-of-the-linked-list) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/nikhilprti2008/leetcode-solutions/tree/main/Solutions/0019-remove-nth-node-from-end-of-list) |
+| [0083-remove-duplicates-from-sorted-list](https://github.com/nikhilprti2008/leetcode-solutions/tree/main/Solutions/0083-remove-duplicates-from-sorted-list) |
 
 ## Recursion
 |  |
