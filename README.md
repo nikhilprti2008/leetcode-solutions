@@ -128,6 +128,7 @@
 | [0876-middle-of-the-linked-list](https://github.com/nikhilprti2008/leetcode-solutions/tree/main/Solutions/0876-middle-of-the-linked-list) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/nikhilprti2008/leetcode-solutions/tree/main/Solutions/0019-remove-nth-node-from-end-of-list) |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/nikhilprti2008/leetcode-solutions/tree/main/Solutions/0083-remove-duplicates-from-sorted-list) |
+| [0092-reverse-linked-list-ii](https://github.com/nikhilprti2008/leetcode-solutions/tree/main/Solutions/0092-reverse-linked-list-ii) |
 
 ## Recursion
 |  |
